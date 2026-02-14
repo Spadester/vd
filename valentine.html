@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine? (Pretty Please?)</title>
+    <style>
+        body {
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            background-color: #ffe6f2;
+            color: #d63384;
+            text-align: center;
+            padding: 20px;
+        }
+        h1 {
+            font-size: 3em;
+            color: #ff1493;
+        }
+        .heart {
+            font-size: 5em;
+            color: #ff69b4;
+        }
+        .message {
+            font-size: 1.5em;
+            margin: 20px;
+        }
+        .buttons {
+            margin-top: 30px;
+        }
+        button {
+            font-size: 1.2em;
+            padding: 10px 20px;
+            margin: 10px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        .yes {
+            background-color: #ff69b4;
+            color: white;
+        }
+        .no {
+            background-color: #ffb6c1;
+            color: #d63384;
+        }
+        .no:hover {
+            background-color: #ff1493;
+            transform: scale(1.1);
+        }
+        .funny {
+            display: none;
+            font-size: 1.2em;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Will You Be My Valentine? 💖</h1>
+    <div class="heart">❤️</div>
+    <div class="message">
+        Hey AASANAH, you're the peanut butter to my jelly, the cheese to my macaroni, and the avocado to my toast. Basically, you're my everything! Will you make my Valentine's Day by saying yes? If not, I'll have to resort to my backup plan: eating all the chocolates myself. 😢
+    </div>
+    <div class="buttons">
+        <button class="yes" onclick="sayYes()">Yes! 😍</button>
+        <button class="no" onclick="sayNo()">No... 😏</button>
+    </div>
+    <div id="response" class="funny"></div>
+
+    <script>
+        function sayYes() {
+            document.getElementById('response').innerHTML = "Yay! You're the best! Now, let's go get ice cream and watch rom-coms. I love you more than pizza! 🍕❤️";
+            document.getElementById('response').style.display = 'block';
+        }
+        function sayNo() {
+            document.getElementById('response').innerHTML = "Oh no! My heart is breaking... but fine, I'll just become a professional cat cuddler instead. Kidding! Let's talk about it over tacos? 🌮😉";
+            document.getElementById('response').style.display = 'block';
+        }
+    </script>
+</body>
+</html>
